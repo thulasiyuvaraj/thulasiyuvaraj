@@ -1,204 +1,154 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=6495ED&text=Thulasi%20Y&textBg=false&descAlign=50&descAlignY=57&fontColor=F5F5F5&animation=blinking&fontAlign=50&fontAlignY=42&strokeWidth=2&stroke=4169E1&rotate=0&fontSize=0&desc=Learning%20Data%20Engineering%20|%20Building%20Data%20Pipelines%20&descSize=0" alt="Header" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Thulasi+Yuvaraj;Aspiring+Data+Engineer;Python+%7C+SQL+%7C+ETL+Pipelines" alt="Typing intro" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=5C45F7&background=C9C9C900&width=435&lines=Building%2C+breaking%2C+and+Active+learner" alt="Typing SVG" />
+<p>Coimbatore, Tamil Nadu, India</p>
 
-</div>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-3B82F6?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
 
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=thulasiyuvaraj&color=8B5CF6&style=for-the-badge&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/thulasiyuvaraj?style=for-the-badge&logo=github&color=8B5CF6&labelColor=000000)
-![GitHub User's stars](https://img.shields.io/github/stars/thulasiyuvaraj?style=for-the-badge&logo=github&color=8B5CF6&labelColor=000000)
+![Profile Views](https://komarev.com/ghpvc/?username=thulasiyuvaraj&color=3B82F6&style=flat-square)
 
 </div>
 
-<div align="center">
-Aspiring Data Engineer passionate about building data pipelines, processing large datasets, and transforming raw data into meaningful insights. Currently learning Python, SQL, ETL, and data engineering tools to build scalable, data-driven solutions. 🚀
+---
 
-</div>  
-
-
-##  Technical Skills  
+## Quick Facts
 
 <table align="center" width="100%">
   <tr>
-    <th align="left">Programming Languages</th>
-    <td>
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-    </td>
+    <th align="left">Role</th>
+    <td>Aspiring Data Engineer</td>
   </tr>
-
   <tr>
-    <th align="left">Frontend Development</th>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    </td>
+    <th align="left">Focus</th>
+    <td>Data pipelines, ETL, SQL, Python</td>
   </tr>
-
   <tr>
-    <th align="left">Backend & Frameworks</th>
-    <td>
-     Coming Soon.....
-    </td>
+    <th align="left">Education</th>
+    <td>YOUR DEGREE, YOUR COLLEGE (Year: YOUR YEAR)</td>
   </tr>
-
   <tr>
-    <th align="left">Databases & Tools</th>
-    <td>
-      Coming Soon...
-    </td> 
+    <th align="left">Status</th>
+    <td>🟢 Open to Data Engineering internship / PPO / off-campus roles</td>
   </tr>
 </table>
 
-<br>
+## About Me
 
-## Featured Projects  
+I build data pipelines that take raw data, clean it, and load it into databases so it is ready for analysis. I like solving problems step by step and I practice DSA every week.
+
+## Technical Skills
+
+<table align="center">
+  <tr>
+    <th align="left">Data Engineering</th>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+      <img src="https://img.shields.io/badge/ETL-0A66C2?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Databases</th>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Programming</th>
+    <td>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Tools</th>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+## Experience
+
+<table align="center" width="100%">
+  <tr>
+    <th align="left">Company</th>
+    <th align="left">Role</th>
+    <th align="left">Duration</th>
+  </tr>
+  <tr>
+    <td>LITZ Tech Pvt. Ltd., Coimbatore</td>
+    <td>YOUR ROLE</td>
+    <td>YOUR DURATION</td>
+  </tr>
+</table>
+
+- What you did: YOUR ONE-LINE POINT (use a real result or number if you have one)
+
+## Featured Projects
 
 <table align="center" width="100%">
   <tr>
     <th>Project</th>
     <th>Description</th>
     <th>Tech Stack</th>
+    <th>Status</th>
     <th>Link</th>
   </tr>
-
   <tr>
-    <td><b>ECHOSOUL</b><br><i>Digital Emotional Wellness Platform</i></td>
-    <td>
-      A comprehensive mental health platform designed to help teens and young adults process emotions, reflect, and grow through therapeutic tools and AI-powered support.
-    </td>
-    <td>
-      React.js • Tailwind CSS • MongoDB • Firebase • AI APIs
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sabariyuhendh/echosoul" target="_blank">View →</a>
-    </td>
+    <td><b>ETL Pipeline</b></td>
+    <td>Reads a CSV dataset, cleans it, and loads it into MySQL for SQL reports.</td>
+    <td>Python • Pandas • MySQL</td>
+    <td>🚧 In progress</td>
+    <td><a href="https://github.com/thulasiyuvaraj/YOUR_ETL_REPO">View →</a></td>
   </tr>
-
   <tr>
-    <td><b>VULNERABILITY SCANNER</b><br><i>Real-time Web Application Security Scanner</i></td>
-    <td>
-      A collaborative project to build a real-time vulnerability scanner for web applications with comprehensive reporting and dashboard features.
-    </td>
-    <td>
-      React.js • Tailwind CSS • GitHub
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sabariyuhendh/vulnerability-scanner" target="_blank">View →</a>
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>DEVCONNECT</b><br><i>Developer Social Network & Collaboration Hub</i></td>
-    <td>
-      A specialized social networking and collaboration platform designed exclusively for software developers, unifying professional networking, knowledge exchange, and peer collaboration.
-    </td>
-    <td>
-      React.js • Node.js • MongoDB • WebSockets
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sabariyuhendh/devconnect" target="_blank">View →</a>
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>EXPENSE TRACKER</b><br><i>Financial Management System</i></td>
-    <td>
-      A comprehensive expense tracker application built with Maven, featuring SQL database integration for efficient financial tracking and money management.
-    </td>
-    <td>
-      Java • Maven • MySQL • Spring Boot
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sabariyuhendh/expense-tracker" target="_blank">View →</a>
-    </td>
+    <td><b>YOUR PROJECT 2</b></td>
+    <td>One line about what it does.</td>
+    <td>Your tech stack</td>
+    <td>✅ Completed</td>
+    <td><a href="https://github.com/thulasiyuvaraj/YOUR_REPO">View →</a></td>
   </tr>
 </table>
 
+## Problem Solving
 
-##  DSA & Problem Solving Achievements
+| Platform | Problems Solved |
+|----------|-----------------|
+| LeetCode | 400+ |
+| CodeChef | 599+ |
 
-###  **1222+ Problems Solved Across Platforms**
+## Certifications
 
-| Platform | Problems Solved | Max Rating |
-|----------|----------------|------------|
-| **LeetCode** | 400+| 1376 |
-| **CodeChef** | 599+ | 910 |
-| **CodeForces** | 10 | - |
-| **GeeksForGeeks** | 09 | - |
+- YOUR CERTIFICATE NAME – Issuer (Year)
 
-##  GitHub Analytics
+## Currently Learning
 
-<div align="center">
+- SQL: joins and window functions
+- Pandas and data cleaning
+- ETL pipeline design
+- AWS basics: S3, Glue, Athena
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thulasiyuvaraj&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&icon_color=8B5CF6&ring_color=8B5CF6&border_color=8B5CF6" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulasiyuvaraj&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" alt="Top Languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thulasiyuvaraj&theme=dark&hide_border=true&background=0D1117&stroke=8B5CF6&ring=8B5CF6&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=FFFFFF" alt="GitHub Streak" />
-
-</div>
+## GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thulasiyuvaraj&theme=react-dark&hide_border=true&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&title_color=8B5CF6" alt="Activity Graph" />
-
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thulasiyuvaraj/thulasiyuvaraj/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thulasiyuvaraj/thulasiyuvaraj/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/thulasiyuvaraj/thulasiyuvaraj/output/github-snake.svg" />
-</picture>
-
-</div>  
-
----
-
-##  GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=thulasiyuvaraj&theme=darkhub&no-frame=true&row=1&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=thulasiyuvaraj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulasiyuvaraj&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
 
 ---
 
-##  Currently Learning  
-- Advanced React patterns and state management
-- Backend integration with Firebase & MongoDB
-- Advanced Data Structures & Algorithms
-- Problem Solving techniques and optimization
-- Full-Stack Development best practices
-
----
-
-##  Connect with Me  
-<p align="left">
-  <a href="https://github.com/thulasiyuvaraj"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sabariyuhendhran/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sabariyuhendhran@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>  
-
----
-
 <div align="center">
 
-###  Fun Fact
-*"In the vast universe of code, every problem is just a star waiting to be discovered!"*
-
-**⭐ From [thulasiyuvaraj](https://github.com/thulasiyuvaraj)**
+### 📫 Hiring a Data Engineer intern or fresher?
+**Let's talk.** [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL)
 
 </div>
-
